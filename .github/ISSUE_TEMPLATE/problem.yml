@@ -1,0 +1,21 @@
+name: Report a problem
+description: Something in BOZISM doesn't work as it should
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Reports here are public, so please don't include anything private.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+      placeholder: I pressed Next and the music stopped instead of moving on to the next song.
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Problem report
+      description: In BOZISM press **?**, then click **Report a problem**. It copies a report to your clipboard (your Windows user name is taken out); paste it here.
+      render: text
