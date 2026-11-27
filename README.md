@@ -1,6 +1,12 @@
 # BOZISM
 
-A music player for Windows. YouTube, your Spotify playlists and your own music files in one place, with:
+A music player for Windows. YouTube, your Spotify playlists and your own music files in one place.
+
+![BOZISM playing a playlist](screenshots/main.png)
+
+**[Download the latest version](https://github.com/bozker/BOZISM/releases/latest)** for Windows 10 and 11.
+
+## What it does
 
 - **Any speed**, smoothly, with or without keeping the pitch
 - **Tuning**: 432 Hz, Solfeggio frequencies and more, measured per song
@@ -8,6 +14,25 @@ A music player for Windows. YouTube, your Spotify playlists and your own music f
 - **Synced lyrics**, a **mini player** that stays on top, and full-screen lyrics
 - Smart playlists, stats, duplicate finder, themes
 - Optional **Discord** "Listening to" status and **Last.fm** scrobbling
+
+<table>
+  <tr>
+    <td width="50%"><img src="screenshots/lyrics.png" alt="Synced lyrics"></td>
+    <td width="50%"><img src="screenshots/sound.png" alt="Even volume, equaliser and crossfade"></td>
+  </tr>
+  <tr>
+    <td align="center">Lyrics that follow the song</td>
+    <td align="center">Even volume, equaliser, crossfade</td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="screenshots/mini.png" alt="The mini player"></td>
+    <td width="50%"><img src="screenshots/light.png" alt="The light theme"></td>
+  </tr>
+  <tr>
+    <td align="center">A mini player that stays on top</td>
+    <td align="center">Light and dark themes</td>
+  </tr>
+</table>
 
 ## Download
 
