@@ -27,6 +27,10 @@ BOZISM shows its window with Microsoft Edge WebView2. Windows 11 has it built in
 
 Everything stays on your PC: your library is in your Music folder (`Music\BOZISM`). BOZISM collects nothing and has no account. It connects to YouTube (to play music), LRCLIB (lyrics), GitHub (once a day, to check for a new version), and Spotify, Discord or Last.fm only if you connect them yourself.
 
+## Something not working?
+
+In BOZISM press **?** and click **Report a problem**: it copies a short report (BOZISM's version, your Windows version and BOZISM's own log, with your Windows user name taken out) and opens the **[report form](https://github.com/bozker/BOZISM/issues/new?template=problem.yml)**, where you paste it. Reports are public, and need a free GitHub account.
+
 ## Uninstall
 
 Windows **Settings > Apps > BOZISM > Uninstall**. It asks whether to keep your library, so it's still there if you reinstall.
