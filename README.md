@@ -42,7 +42,11 @@ Windows 10 or 11 (64-bit). Installs just for you, no admin rights needed. BOZISM
 
 ### "Windows protected your PC"
 
-BOZISM isn't signed with a paid certificate, so Windows warns you the first time you run the installer: click **More info**, then **Run anyway**. Some antivirus apps may flag it by mistake for the same reason.
+BOZISM isn't signed with a paid certificate, so Windows warns you the first time you run the installer: click **More info**, then **Run anyway**.
+
+### Antivirus
+
+Microsoft Defender and the other major antivirus programs (Kaspersky, Norton, McAfee, Bitdefender, Avast, ESET, Malwarebytes and more) find nothing in BOZISM. A few scanners that judge files by how they look flag new, unsigned installers like this one by mistake; each release's notes link to its full [VirusTotal](https://www.virustotal.com) report.
 
 ### WebView2
 
