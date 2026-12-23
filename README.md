@@ -14,7 +14,9 @@ A music player for Windows, macOS and Linux. YouTube, your Spotify playlists and
 - **Synced lyrics**, a **mini player** that stays on top, and full-screen lyrics
 - **Make it yours**: picture and GIF backgrounds, gradient themes, your own fonts and app icon
 - **Volume up to 200%**, whole YouTube and Spotify playlists, your Spotify data export
-- Smart playlists, stats, duplicate finder, playlists in your own order
+- Smart playlists, stats, duplicate finder, playlists in your own order, and in folders (2.1.0: Windows and Linux for now)
+- **Offline playback** of the songs you also have as files (2.1.0: Windows and Linux for now)
+- **Move your library** to another computer, over Wi-Fi or as a file (2.1.0: Windows and Linux for now)
 - Optional **Discord** "Listening to" status and **Last.fm** scrobbling
 
 <table>
@@ -41,7 +43,7 @@ A music player for Windows, macOS and Linux. YouTube, your Spotify playlists and
 **[Download the latest version](https://github.com/bozker/BOZISM/releases/latest)**:
 
 - **Windows**: `BOZISM-Setup-<version>.exe`, about 14 MB
-- **Mac**: `BOZISM-mac-arm64.zip` for Apple silicon (M1 and newer), `BOZISM-mac-x64.zip` for Intel Macs, about 130 MB (see [Mac](#mac) below)
+- **Mac**: `BOZISM-mac-arm64.zip` for Apple silicon (M1 and newer), `BOZISM-mac-x64.zip` for Intel Macs, about 130 MB (see [Mac](#mac) below; the newest for Macs is [2.0.3.1](https://github.com/bozker/BOZISM/releases/tag/v2.0.3.1) for now, 2.1.0 is coming later)
 - **Linux**: `BOZISM-x86_64.AppImage`, about 120 MB (see [Linux](#linux) below)
 
 Windows 10 or 11 (64-bit). Installs just for you, no admin rights needed. BOZISM checks for updates once a day and installs them when you say so.
@@ -62,7 +64,7 @@ BOZISM shows its window with Microsoft Edge WebView2. Windows 11 has it built in
 
 BOZISM for Mac needs macOS 12 (Monterey) or newer. Not sure which Mac you have? Apple menu > **About This Mac**: "Chip: Apple M..." is Apple silicon, "Processor: Intel" is Intel.
 
-1. Download [`BOZISM-mac-arm64.zip`](https://github.com/bozker/BOZISM/releases/latest/download/BOZISM-mac-arm64.zip) (Apple silicon) or [`BOZISM-mac-x64.zip`](https://github.com/bozker/BOZISM/releases/latest/download/BOZISM-mac-x64.zip) (Intel), and double-click it to unzip it.
+1. Download [`BOZISM-mac-arm64.zip`](https://github.com/bozker/BOZISM/releases/download/v2.0.3.1/BOZISM-mac-arm64.zip) (Apple silicon) or [`BOZISM-mac-x64.zip`](https://github.com/bozker/BOZISM/releases/download/v2.0.3.1/BOZISM-mac-x64.zip) (Intel), and double-click it to unzip it.
 2. Drag **BOZISM** into your **Applications** folder (updates need it there).
 3. Open it. BOZISM isn't signed by Apple (that needs a paid Apple developer account), so the first time macOS stops it:
    - **macOS 15 (Sequoia) and newer**: click **Done**, open **System Settings > Privacy & Security**, scroll down to "BOZISM was blocked", click **Open Anyway**, then **Open Anyway** again and enter your password.
@@ -93,7 +95,7 @@ In Game Mode BOZISM fills the screen like a game; use the touchscreen, or the tr
 
 ## Privacy
 
-Everything stays on your computer: your library is in your Music folder (`Music\BOZISM`, on a Mac or Linux `~/Music/BOZISM`). BOZISM collects nothing and has no account. It connects to YouTube (to play music), LRCLIB (lyrics), GitHub (once a day, to check for a new version), and Spotify, Discord or Last.fm only if you connect them yourself.
+Everything stays on your computer: your library is in your Music folder (`Music\BOZISM`, on a Mac or Linux `~/Music/BOZISM`). BOZISM collects nothing and has no account. It connects to YouTube (to play music), LRCLIB (lyrics), GitHub (once a day, to check for a new version), and Spotify, Discord or Last.fm only if you connect them yourself. If you copy your library to another computer over Wi-Fi, it goes straight from one to the other, only while you have that open; it isn't encrypted, so do it on a network you trust.
 
 ## Something not working?
 
