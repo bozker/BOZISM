@@ -14,9 +14,9 @@ A music player for Windows, macOS and Linux. YouTube, your Spotify playlists and
 - **Synced lyrics**, a **mini player** that stays on top, and full-screen lyrics
 - **Make it yours**: picture and GIF backgrounds, gradient themes, your own fonts and app icon
 - **Volume up to 200%**, whole YouTube and Spotify playlists, your Spotify data export
-- Smart playlists, stats, duplicate finder, playlists in your own order, and in folders (2.1.0: Windows and Linux for now)
-- **Offline playback** of the songs you also have as files (2.1.0: Windows and Linux for now)
-- **Move your library** to another computer, over Wi-Fi or as a file (2.1.0: Windows and Linux for now)
+- Smart playlists, stats, duplicate finder, playlists in your own order, and in folders (Windows and Linux for now)
+- **Offline playback** of the songs you also have as files (Windows and Linux for now)
+- **Move your library** to another computer, over Wi-Fi or as a file (Windows and Linux for now)
 - Optional **Discord** "Listening to" status and **Last.fm** scrobbling
 
 <table>
@@ -43,10 +43,10 @@ A music player for Windows, macOS and Linux. YouTube, your Spotify playlists and
 **[Download the latest version](https://github.com/bozker/BOZISM/releases/latest)**:
 
 - **Windows**: `BOZISM-Setup-<version>.exe`, about 14 MB
-- **Mac**: `BOZISM-mac-arm64.zip` for Apple silicon (M1 and newer), `BOZISM-mac-x64.zip` for Intel Macs, about 130 MB (see [Mac](#mac) below; the newest for Macs is [2.0.3.1](https://github.com/bozker/BOZISM/releases/tag/v2.0.3.1) for now, 2.1.0 is coming later)
+- **Mac**: `BOZISM-mac-arm64.zip` for Apple silicon (M1 and newer), `BOZISM-mac-x64.zip` for Intel Macs, about 130 MB (see [Mac](#mac) below; the newest for Macs is [2.0.3.1](https://github.com/bozker/BOZISM/releases/tag/v2.0.3.1) for now, a newer one is coming later)
 - **Linux**: `BOZISM-x86_64.AppImage`, about 120 MB (see [Linux](#linux) below)
 
-Windows 10 or 11 (64-bit). Installs just for you, no admin rights needed. BOZISM checks for updates once a day and installs them when you say so.
+Windows 10 or 11 (64-bit). Installs just for you, no admin rights needed. BOZISM looks for updates when it opens and once a day; when there is one, a red dot appears on its logo, and one click on **Update** installs it.
 
 ### "Windows protected your PC"
 
@@ -80,7 +80,7 @@ BOZISM for Linux is one file, `BOZISM-x86_64.AppImage`: nothing to install, and 
 2. Allow it to run: right-click it, **Properties > Permissions**, tick **Allow executing file as program** (or in a terminal: `chmod +x BOZISM-x86_64.AppImage`).
 3. Double-click it. The first time, BOZISM adds itself to your app menu, so after that you can open it from there.
 
-BOZISM checks for updates once a day; when you say so it downloads the new version over the same file and opens again. Your library is in your Music folder (`~/Music/BOZISM`), and the system's media controls (media keys, your desktop's media widget, Bluetooth headphones' buttons) work with it.
+BOZISM looks for updates when it opens and once a day; when there is one, a red dot appears on its logo, and one click on **Update** downloads it over the same file and opens BOZISM again. Your library is in your Music folder (`~/Music/BOZISM`), and the system's media controls (media keys, your desktop's media widget, Bluetooth headphones' buttons) work with it.
 
 If it doesn't open, start it from a terminal (`./BOZISM-x86_64.AppImage`) to see why. If it mentions FUSE, install it (Ubuntu, Mint, Debian: `sudo apt install fuse3`), or run BOZISM without it: `./BOZISM-x86_64.AppImage --appimage-extract-and-run` (slower to open).
 
@@ -95,7 +95,7 @@ In Game Mode BOZISM fills the screen like a game; use the touchscreen, or the tr
 
 ## Privacy
 
-Everything stays on your computer: your library is in your Music folder (`Music\BOZISM`, on a Mac or Linux `~/Music/BOZISM`). BOZISM collects nothing and has no account. It connects to YouTube (to play music), LRCLIB (lyrics), GitHub (once a day, to check for a new version), and Spotify, Discord or Last.fm only if you connect them yourself. If you copy your library to another computer over Wi-Fi, it goes straight from one to the other, only while you have that open; it isn't encrypted, so do it on a network you trust.
+Everything stays on your computer: your library is in your Music folder (`Music\BOZISM`, on a Mac or Linux `~/Music/BOZISM`). BOZISM collects nothing and has no account. It connects to YouTube (to play music), LRCLIB (lyrics), GitHub (when it opens and once a day, to check for a new version; click the logo to turn that off), and Spotify, Discord or Last.fm only if you connect them yourself. If you copy your library to another computer over Wi-Fi, it goes straight from one to the other, only while you have that open; it isn't encrypted, so do it on a network you trust.
 
 ## Something not working?
 
